@@ -1,7 +1,17 @@
-# The Livermore Protocol — Field Manual
+# The Livermore Protocol — Field Manual (trader.mom)
+
+**Live site:** https://www.trader.mom  
+**Platform:** Vercel  
+**Vercel project:** manoj-kandlikars-projects/mystockbook
 
 A living, interactive trading book built on Next.js + MDX.
 Each post is a chapter. Each chart is a live React component.
+
+## Key file
+- `app/layout.tsx` — root layout with nav and footer; backlinks in footer
+
+## Backlinks
+Footer `<a>` tags linking to [winstockoptions.com](https://winstockoptions.com).
 
 ---
 
