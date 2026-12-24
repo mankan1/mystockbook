@@ -87,6 +87,22 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             For educational purposes only. Not financial advice.<br />
             All pattern statistics derived from proprietary /ES dataset (Jan–Mar 2026, 60 sessions).
           </div>
+          <div style={{ marginTop: '1rem', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+            <a href="https://winstockoptions.com" target="_blank" rel="noopener noreferrer"
+               style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--gold)', textDecoration: 'none', fontWeight: 700 }}>
+              TraderValue EdgeOS signals ↗
+            </a>
+            <span style={{ color: 'var(--border)', fontSize: '0.7rem' }}>·</span>
+            <a href="https://winstockoptions.com/options-strategy/long-call" target="_blank" rel="noopener noreferrer"
+               style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-dim)', textDecoration: 'none' }}>
+              Options strategies ↗
+            </a>
+            <span style={{ color: 'var(--border)', fontSize: '0.7rem' }}>·</span>
+            <a href="https://winstockoptions.com/sctr" target="_blank" rel="noopener noreferrer"
+               style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--text-dim)', textDecoration: 'none' }}>
+              SCTR scanner ↗
+            </a>
+          </div>
         </footer>
       </body>
     </html>
