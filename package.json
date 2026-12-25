@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "postbuild": "node -e \"fetch('https://api.indexnow.org/indexnow?url=https://www.trader.mom&key=9db753f90f7b4cd297a0c29975511fb1&keyLocation=https://www.trader.mom/9db753f90f7b4cd297a0c29975511fb1.txt').then(r=>console.log('IndexNow:',r.status)).catch(()=>{})\"",
     "start": "next start",
     "lint": "next lint",
     "export-kdp": "node scripts/export-to-kdp.js",
